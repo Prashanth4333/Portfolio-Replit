@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "Data Analytics Dashboard",
+    "description": "Interactive dashboard built with React and D3.js for visualizing complex datasets with real-time updates and filtering capabilities.",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+    "tags": ["React", "D3.js", "Python"],
+    "githubUrl": "https://github.com/prashanthchittimalla/data-dashboard",
+    "liveUrl": "https://dashboard-demo.vercel.app",
+    "gradient": "from-purple-500 to-pink-500",
+    "borderColor": "border-purple-500/50"
+  },
+  {
+    "id": 2,
+    "title": "E-commerce Platform",
+    "description": "Full-stack e-commerce solution with user authentication, payment integration, and admin dashboard built using modern web technologies.",
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "githubUrl": "https://github.com/prashanthchittimalla/ecommerce-app",
+    "liveUrl": "https://ecommerce-demo.vercel.app",
+    "gradient": "from-blue-500 to-indigo-500",
+    "borderColor": "border-blue-500/50"
+  },
+  {
+    "id": 3,
+    "title": "ML Prediction Model",
+    "description": "Machine learning model for predictive analytics with data preprocessing, feature engineering, and model evaluation using Python and scikit-learn.",
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
+    "tags": ["Python", "Scikit-learn", "Pandas"],
+    "githubUrl": "https://github.com/prashanthchittimalla/ml-prediction",
+    "liveUrl": "https://ml-model-demo.herokuapp.com",
+    "gradient": "from-green-500 to-emerald-500",
+    "borderColor": "border-green-500/50"
+  }
+]
