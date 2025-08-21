@@ -121,12 +121,12 @@ export default function ContactSection() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h3 className="text-2xl font-bold text-white mb-6" data-testid="text-send-message">Send Message</h3>
+            <h3 className="text-2xl font-bold text-foreground mb-6" data-testid="text-send-message">Send Message</h3>
             
             <form onSubmit={handleSubmit} className="space-y-6" data-testid="form-contact">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
-                  <Label htmlFor="name" className="text-gray-300">Name *</Label>
+                  <Label htmlFor="name" className="text-foreground">Name *</Label>
                   <Input
                     id="name"
                     name="name"
@@ -139,7 +139,7 @@ export default function ContactSection() {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="phone" className="text-gray-300">Phone</Label>
+                  <Label htmlFor="phone" className="text-foreground">Phone</Label>
                   <Input
                     id="phone"
                     name="phone"
@@ -154,7 +154,7 @@ export default function ContactSection() {
               </div>
               
               <div>
-                <Label htmlFor="email" className="text-gray-300">Email *</Label>
+                <Label htmlFor="email" className="text-foreground">Email *</Label>
                 <Input
                   id="email"
                   name="email"
@@ -169,7 +169,7 @@ export default function ContactSection() {
               </div>
               
               <div>
-                <Label htmlFor="message" className="text-gray-300">Message *</Label>
+                <Label htmlFor="message" className="text-foreground">Message *</Label>
                 <Textarea
                   id="message"
                   name="message"
@@ -177,7 +177,7 @@ export default function ContactSection() {
                   onChange={handleInputChange}
                   required
                   rows={5}
-                  className="bg-slate-700 border-slate-600 text-white placeholder-gray-400 focus:border-purple-500 resize-none"
+                  className="bg-input border-border text-foreground placeholder-muted-foreground focus:border-orange-500 dark:focus:border-purple-500 resize-none"
                   placeholder="Tell me about your project or just say hello..."
                   data-testid="textarea-message"
                 />
