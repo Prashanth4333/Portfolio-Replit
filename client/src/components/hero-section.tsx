@@ -17,7 +17,7 @@ export default function HeroSection() {
   return (
     <section id="home" className="min-h-screen relative flex items-center justify-center overflow-hidden">
       {/* Animated gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 dark:from-purple-600 dark:via-blue-600 dark:to-indigo-800 animate-gradient"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-orange-400 via-red-500 to-pink-500 dark:from-gray-900 dark:via-blue-900 dark:to-black animate-gradient"></div>
       
       {/* Floating particles background */}
       <div className="absolute inset-0">
@@ -66,7 +66,7 @@ export default function HeroSection() {
         >
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
             <span className="block text-white">Hello, I'm</span>
-            <span className="block bg-gradient-to-r from-yellow-300 via-orange-400 to-red-400 dark:from-yellow-400 dark:via-pink-400 dark:to-cyan-400 bg-clip-text text-transparent">
+            <span className="block bg-gradient-to-r from-orange-400 via-red-500 to-pink-500 dark:from-blue-400 dark:via-cyan-400 dark:to-blue-300 bg-clip-text text-transparent">
               Prashanth Chittimalla
             </span>
           </h1>
@@ -77,7 +77,7 @@ export default function HeroSection() {
             <button
               onClick={() => scrollToSection("projects")}
               data-testid="button-view-work"
-              className="group bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 dark:from-purple-500 dark:to-blue-500 dark:hover:from-purple-600 dark:hover:to-blue-600 px-8 py-4 rounded-full text-white font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl"
+              className="group bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 dark:from-blue-600 dark:to-blue-500 dark:hover:from-blue-700 dark:hover:to-blue-600 px-8 py-4 rounded-full text-white font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl"
             >
               View My Work
               <ArrowRight className="ml-2 h-4 w-4 inline group-hover:translate-x-1 transition-transform duration-300" />
