@@ -43,16 +43,16 @@ export default function AboutSection() {
             <div className="mt-8 flex flex-wrap gap-4">
               <div className="bg-gradient-to-r from-orange-500/20 to-red-500/20 dark:from-purple-500/20 dark:to-blue-500/20 px-4 py-2 rounded-full border border-orange-500/30 dark:border-purple-500/30">
                 <GraduationCap className="inline h-4 w-4 mr-2 text-orange-500 dark:text-purple-400" />
-                <span className="text-sm font-medium text-foreground">Data Science Specialist</span>
+                <span className="text-sm font-medium text-foreground">Data Science</span>
               </div>
               <div className="bg-gradient-to-r from-red-500/20 to-orange-600/20 dark:from-blue-500/20 dark:to-indigo-500/20 px-4 py-2 rounded-full border border-red-500/30 dark:border-blue-500/30">
                 <Code className="inline h-4 w-4 mr-2 text-red-500 dark:text-blue-400" />
                 <span className="text-sm font-medium text-foreground">Full Stack Developer</span>
               </div>
-              <div className="bg-gradient-to-r from-orange-600/20 to-yellow-500/20 dark:from-green-500/20 dark:to-emerald-500/20 px-4 py-2 rounded-full border border-orange-600/30 dark:border-green-500/30">
+              {/* <div className="bg-gradient-to-r from-orange-600/20 to-yellow-500/20 dark:from-green-500/20 dark:to-emerald-500/20 px-4 py-2 rounded-full border border-orange-600/30 dark:border-green-500/30">
                 <TrendingUp className="inline h-4 w-4 mr-2 text-orange-600 dark:text-green-400" />
                 <span className="text-sm font-medium text-foreground">Problem Solver</span>
-              </div>
+              </div> */}
             </div>
           </motion.div>
           
@@ -86,7 +86,7 @@ export default function AboutSection() {
                         </div>
                         <div className="text-center">
                           <div className="font-semibold text-foreground">Projects</div>
-                          <div className="text-muted-foreground">3+ Major Projects</div>
+                          <div className="text-muted-foreground">2+ Major Projects</div>
                         </div>
                       </div>
                     </div>
@@ -120,7 +120,7 @@ export default function AboutSection() {
             <motion.div 
               className="absolute -top-6 -right-6 bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-500 dark:to-blue-500 p-6 rounded-2xl shadow-xl"
               animate={{
-                y: [0, -10, 0],
+                y: [0, -15, 0],
               }}
               transition={{
                 duration: 3,
@@ -137,7 +137,7 @@ export default function AboutSection() {
             <motion.div 
               className="absolute -bottom-6 -left-6 bg-gradient-to-r from-red-500 to-orange-600 dark:from-blue-500 dark:to-indigo-500 p-6 rounded-2xl shadow-xl"
               animate={{
-                y: [0, -10, 0],
+                y: [0, -15, 0],
               }}
               transition={{
                 duration: 3,

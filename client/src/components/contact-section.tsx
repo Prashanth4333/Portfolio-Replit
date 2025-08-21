@@ -38,17 +38,33 @@ export default function ContactSection() {
     }
 
     try {
-      // EmailJS integration would go here
-      // For now, we'll simulate the submission
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      
-      toast({
-        title: "Message Sent!",
-        description: "Thank you for your message! I will get back to you soon.",
+      const web3FormData = new FormData();
+      web3FormData.append("access_key", "c87cf4af-1712-4d0b-9e52-dd963fa5b94c"); // 🔑 replace with your Web3Forms access key
+      web3FormData.append("name", formData.name);
+      web3FormData.append("phone", formData.phone);
+      web3FormData.append("email", formData.email);
+      web3FormData.append("message", formData.message);
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: web3FormData,
       });
 
-      // Reset form
-      setFormData({ name: "", phone: "", email: "", message: "" });
+      const data = await response.json();
+
+      if (data.success) {
+        toast({
+          title: "Message Sent!",
+          description: "Thank you for your message! I will get back to you soon.",
+        });
+        setFormData({ name: "", phone: "", email: "", message: "" });
+      } else {
+        toast({
+          title: "Error",
+          description: data.message || "Failed to send message. Please try again.",
+          variant: "destructive",
+        });
+      }
     } catch (error) {
       toast({
         title: "Error",
@@ -82,9 +98,9 @@ export default function ContactSection() {
   ];
 
   const socialLinks = [
-    { icon: Linkedin, href: "#", gradient: "from-blue-600 to-blue-700" },
-    { icon: Github, href: "#", gradient: "from-gray-700 to-gray-800" },
-    { icon: Twitter, href: "#", gradient: "from-blue-400 to-blue-500" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/prashanth-chittimalla/", gradient: "from-blue-600 to-blue-700" },
+    { icon: Github, href: "https://github.com/Prashanth4333/", gradient: "from-gray-700 to-gray-800" },
+    // { icon: Twitter, href: "#", gradient: "from-blue-400 to-blue-500" },
     { 
       icon: Mail, 
       href: "mailto:prashanthchittimalla2@gmail.com", 
