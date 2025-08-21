@@ -120,23 +120,23 @@ export default function SkillsSection() {
           
           {/* Design Tools */}
           <motion.div
-            className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-2xl shadow-xl border border-slate-700 hover:border-green-500/50 transition-all duration-300 hover:transform hover:scale-105"
+            className="bg-gradient-to-br from-card to-muted p-8 rounded-2xl shadow-xl border border-border hover:border-orange-600/50 dark:hover:border-green-500/50 transition-all duration-300 hover:transform hover:scale-105"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-gradient-to-r from-orange-600 to-yellow-500 dark:from-green-500 dark:to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
                 <Palette className="text-white h-8 w-8" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2" data-testid="text-design-tools">Design Tools</h3>
-              <p className="text-gray-400">UI/UX & Data Visualization</p>
+              <h3 className="text-2xl font-bold text-foreground mb-2" data-testid="text-design-tools">Design Tools</h3>
+              <p className="text-muted-foreground">UI/UX & Data Visualization</p>
             </div>
             
             <div className="space-y-6">
               <div className="design-tool-item">
-                <div className="flex items-center p-4 bg-slate-700/30 rounded-xl hover:bg-slate-700/50 transition-all duration-300">
+                <div className="flex items-center p-4 bg-muted/30 rounded-xl hover:bg-muted/50 transition-all duration-300">
                   <div className="w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-500 dark:to-pink-500 rounded-lg flex items-center justify-center mr-4">
                     <span className="text-white text-xl font-bold">F</span>
                   </div>
@@ -151,7 +151,7 @@ export default function SkillsSection() {
               </div>
               
               <div className="design-tool-item">
-                <div className="flex items-center p-4 bg-slate-700/30 rounded-xl hover:bg-slate-700/50 transition-all duration-300">
+                <div className="flex items-center p-4 bg-muted/30 rounded-xl hover:bg-muted/50 transition-all duration-300">
                   <div className="w-12 h-12 bg-gradient-to-r from-red-500 to-orange-600 dark:from-yellow-500 dark:to-orange-500 rounded-lg flex items-center justify-center mr-4">
                     <span className="text-white text-xl">📊</span>
                   </div>

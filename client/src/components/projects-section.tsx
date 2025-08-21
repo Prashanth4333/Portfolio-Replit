@@ -31,7 +31,7 @@ export default function ProjectsSection() {
       <section id="projects" className="py-20 bg-background dark:bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-purple-500 mx-auto"></div>
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-orange-500 dark:border-purple-500 mx-auto"></div>
             <p className="text-muted-foreground mt-4">Loading projects...</p>
           </div>
         </div>
@@ -75,7 +75,7 @@ export default function ProjectsSection() {
           {projects?.map((project, index) => (
             <motion.div
               key={project.id}
-              className={`project-card bg-gradient-to-br from-slate-800 to-slate-700 rounded-2xl overflow-hidden shadow-xl border border-slate-600 hover:${project.borderColor} transition-all duration-300 hover:transform hover:scale-105 group`}
+              className={`project-card bg-gradient-to-br from-card to-muted rounded-2xl overflow-hidden shadow-xl border border-border hover:${project.borderColor} transition-all duration-300 hover:transform hover:scale-105 group`}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -89,20 +89,20 @@ export default function ProjectsSection() {
                   className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
                   data-testid={`img-project-${project.id}`}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 dark:from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-2" data-testid={`text-title-${project.id}`}>
+                <h3 className="text-xl font-bold text-foreground mb-2" data-testid={`text-title-${project.id}`}>
                   {project.title}
                 </h3>
-                <p className="text-gray-400 text-sm mb-4" data-testid={`text-description-${project.id}`}>
+                <p className="text-muted-foreground text-sm mb-4" data-testid={`text-description-${project.id}`}>
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tags.map((tag, tagIndex) => (
                     <span
                       key={tagIndex}
-                      className={`px-2 py-1 bg-gradient-to-r ${project.gradient}/20 text-white rounded text-xs`}
+                      className={`px-2 py-1 bg-gradient-to-r ${project.gradient}/20 text-foreground rounded text-xs`}
                       data-testid={`tag-project-${project.id}-${tagIndex}`}
                     >
                       {tag}
@@ -114,7 +114,7 @@ export default function ProjectsSection() {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 bg-slate-600 hover:bg-slate-500 px-4 py-2 rounded-lg text-white text-center text-sm font-medium transition-colors duration-300"
+                    className="flex-1 bg-muted hover:bg-muted/80 px-4 py-2 rounded-lg text-foreground text-center text-sm font-medium transition-colors duration-300"
                     data-testid={`link-github-${project.id}`}
                   >
                     <Github className="inline h-4 w-4 mr-2" />
