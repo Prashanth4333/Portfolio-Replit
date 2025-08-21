@@ -17,7 +17,7 @@ export default function Navbar() {
           }
         });
       },
-      { threshold: 0.6 }
+      { threshold: 0.3, rootMargin: "-64px 0px -50% 0px" }
     );
 
     sections.forEach((section) => observer.observe(section));
@@ -27,12 +27,13 @@ export default function Navbar() {
   const scrollToSection = (sectionId: string) => {
     const section = document.getElementById(sectionId);
     if (section) {
-      const navHeight = 64; // navbar height
+      const navHeight = 80; // navbar height + padding
       const targetPosition = section.offsetTop - navHeight;
       window.scrollTo({
         top: targetPosition,
         behavior: "smooth",
       });
+      setActiveSection(sectionId);
     }
     setIsMobileMenuOpen(false);
   };
@@ -51,7 +52,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0">
-            <span className="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
+            <span className="text-xl font-bold bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-400 dark:to-blue-400 bg-clip-text text-transparent">
               PC
             </span>
           </div>

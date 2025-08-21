@@ -70,59 +70,45 @@ export default function EducationSection() {
           </p>
         </motion.div>
         
-        <div className="relative">
-          {/* Timeline line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-orange-500 to-red-500 dark:from-purple-500 dark:to-blue-500 hidden lg:block"></div>
-          
-          <div className="space-y-12">
-            {educationData.map((edu, index) => (
-              <motion.div
-                key={edu.id}
-                className={`flex flex-col lg:${index % 2 === 0 ? 'flex-row' : 'flex-row-reverse'} items-center`}
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.2 }}
-              >
-                <div className="lg:w-1/2 lg:px-12 mb-8 lg:mb-0">
-                  <div className={`bg-gradient-to-br from-card to-muted p-8 rounded-2xl shadow-xl border border-border hover:${edu.borderColor} transition-all duration-300 hover:transform hover:scale-105`}>
-                    <div className="flex items-center mb-4">
-                      <div className={`w-12 h-12 bg-gradient-to-r ${edu.gradient} rounded-full flex items-center justify-center mr-4`}>
-                        <edu.icon className="text-white h-6 w-6" />
-                      </div>
-                      <div>
-                        <h3 className="text-xl font-bold text-foreground" data-testid={`text-degree-${edu.id}`}>{edu.degree}</h3>
-                        <p className={`${edu.iconColor} font-medium`} data-testid={`text-period-${edu.id}`}>{edu.period}</p>
-                      </div>
-                    </div>
-                    <h4 className="text-2xl font-bold text-foreground mb-2" data-testid={`text-institution-${edu.id}`}>{edu.institution}</h4>
-                    <p className="text-muted-foreground mb-4" data-testid={`text-field-${edu.id}`}>{edu.field}</p>
-                    <p className="text-sm text-muted-foreground/80 mb-4" data-testid={`text-location-${edu.id}`}>{edu.location}</p>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {edu.tags.map((tag, tagIndex) => (
-                        <span
-                          key={tagIndex}
-                          className={`px-3 py-1 bg-gradient-to-r ${edu.gradient}/20 text-foreground rounded-full text-sm`}
-                          data-testid={`tag-${edu.id}-${tagIndex}`}
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {educationData.map((edu, index) => (
+            <motion.div
+              key={edu.id}
+              className={`bg-gradient-to-br from-card to-muted p-8 rounded-2xl shadow-xl border border-border hover:${edu.borderColor} transition-all duration-300 hover:transform hover:scale-105`}
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: index * 0.2 }}
+            >
+              <div className="flex items-center mb-6">
+                <div className={`w-16 h-16 bg-gradient-to-r ${edu.gradient} rounded-2xl flex items-center justify-center mr-4`}>
+                  <edu.icon className="text-white h-8 w-8" />
                 </div>
-                <div className={`lg:w-1/2 lg:px-12`}>
-                  <div className={`text-center ${index % 2 === 0 ? 'lg:text-left' : 'lg:text-right'}`}>
-                    <div className={`w-6 h-6 ${edu.dotColor} rounded-full mx-auto ${index % 2 === 0 ? 'lg:mx-0' : 'lg:ml-auto lg:mr-0'} mb-4 shadow-lg`}></div>
-                    <h5 className="text-lg font-semibold text-foreground mb-2">
-                      {index === 0 ? 'Current Studies' : index === 1 ? 'Foundation Years' : 'Early Excellence'}
-                    </h5>
-                    <p className="text-muted-foreground" data-testid={`text-description-${edu.id}`}>{edu.description}</p>
-                  </div>
+                <div>
+                  <h3 className="text-xl font-bold text-foreground" data-testid={`text-degree-${edu.id}`}>{edu.degree}</h3>
+                  <p className={`${edu.iconColor} font-medium`} data-testid={`text-period-${edu.id}`}>{edu.period}</p>
                 </div>
-              </motion.div>
-            ))}
-          </div>
+              </div>
+              
+              <h4 className="text-2xl font-bold text-foreground mb-3" data-testid={`text-institution-${edu.id}`}>{edu.institution}</h4>
+              <p className="text-muted-foreground mb-2" data-testid={`text-field-${edu.id}`}>{edu.field}</p>
+              <p className="text-sm text-muted-foreground/80 mb-4" data-testid={`text-location-${edu.id}`}>{edu.location}</p>
+              
+              <p className="text-muted-foreground mb-6" data-testid={`text-description-${edu.id}`}>{edu.description}</p>
+              
+              <div className="flex flex-wrap gap-2">
+                {edu.tags.map((tag, tagIndex) => (
+                  <span
+                    key={tagIndex}
+                    className={`px-3 py-1 bg-gradient-to-r ${edu.gradient}/20 text-foreground rounded-full text-sm`}
+                    data-testid={`tag-${edu.id}-${tagIndex}`}
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
