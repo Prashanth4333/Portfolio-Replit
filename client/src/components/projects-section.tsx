@@ -28,11 +28,11 @@ export default function ProjectsSection() {
 
   if (isLoading) {
     return (
-      <section id="projects" className="py-20 bg-slate-900">
+      <section id="projects" className="py-20 bg-background dark:bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-purple-500 mx-auto"></div>
-            <p className="text-gray-400 mt-4">Loading projects...</p>
+            <p className="text-muted-foreground mt-4">Loading projects...</p>
           </div>
         </div>
       </section>
@@ -41,10 +41,10 @@ export default function ProjectsSection() {
 
   if (error) {
     return (
-      <section id="projects" className="py-20 bg-slate-900">
+      <section id="projects" className="py-20 bg-background dark:bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <p className="text-red-400">Failed to load projects. Please try again later.</p>
+            <p className="text-destructive">Failed to load projects. Please try again later.</p>
           </div>
         </div>
       </section>
@@ -52,7 +52,7 @@ export default function ProjectsSection() {
   }
 
   return (
-    <section id="projects" className="py-20 bg-slate-900">
+    <section id="projects" className="py-20 bg-background dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           className="text-center mb-16"
@@ -66,7 +66,7 @@ export default function ProjectsSection() {
               Featured Projects
             </span>
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             A showcase of my recent work and personal projects
           </p>
         </motion.div>

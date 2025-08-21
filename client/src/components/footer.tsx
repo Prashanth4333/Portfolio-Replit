@@ -39,7 +39,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-slate-900 border-t border-slate-800 py-12">
+    <footer className="bg-background dark:bg-slate-900 border-t border-border py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
@@ -48,19 +48,19 @@ export default function Footer() {
                 Prashanth Chittimalla
               </span>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed">
+            <p className="text-muted-foreground text-sm leading-relaxed">
               Computer Science Engineering student specializing in Data Science, passionate about creating innovative web solutions and data-driven applications.
             </p>
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-4">Quick Links</h4>
+            <h4 className="text-foreground font-semibold mb-4">Quick Links</h4>
             <nav className="space-y-2">
               {quickLinks.map((link) => (
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className="block text-gray-400 hover:text-white text-sm transition-colors duration-300 text-left"
+                  className="block text-muted-foreground hover:text-foreground text-sm transition-colors duration-300 text-left"
                   data-testid={`footer-link-${link.id}`}
                 >
                   {link.label}
@@ -70,7 +70,7 @@ export default function Footer() {
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-4">Technologies</h4>
+            <h4 className="text-foreground font-semibold mb-4">Technologies</h4>
             <div className="flex flex-wrap gap-2">
               {technologies.map((tech, index) => (
                 <span
@@ -85,14 +85,14 @@ export default function Footer() {
           </div>
         </div>
         
-        <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-gray-400 text-sm" data-testid="text-copyright">
+        <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center">
+          <p className="text-muted-foreground text-sm" data-testid="text-copyright">
             &copy; 2024 Prashanth Chittimalla. All rights reserved.
           </p>
           <div className="flex gap-4 mt-4 md:mt-0 items-center">
             <button
               onClick={scrollToTop}
-              className="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center gap-1"
+              className="text-muted-foreground hover:text-foreground text-sm transition-colors duration-300 flex items-center gap-1"
               data-testid="button-scroll-top"
             >
               <ArrowUp className="h-4 w-4" />
