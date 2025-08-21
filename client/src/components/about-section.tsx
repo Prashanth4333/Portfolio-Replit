@@ -25,7 +25,7 @@ export default function AboutSection() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-4xl sm:text-5xl font-bold mb-6">
-              <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-400 dark:to-blue-400 bg-clip-text text-transparent">
                 About Me
               </span>
             </h2>
@@ -41,16 +41,16 @@ export default function AboutSection() {
               </p>
             </div>
             <div className="mt-8 flex flex-wrap gap-4">
-              <div className="bg-gradient-to-r from-purple-500/20 to-blue-500/20 px-4 py-2 rounded-full border border-purple-500/30">
-                <GraduationCap className="inline h-4 w-4 mr-2 text-purple-400" />
+              <div className="bg-gradient-to-r from-orange-500/20 to-red-500/20 dark:from-purple-500/20 dark:to-blue-500/20 px-4 py-2 rounded-full border border-orange-500/30 dark:border-purple-500/30">
+                <GraduationCap className="inline h-4 w-4 mr-2 text-orange-500 dark:text-purple-400" />
                 <span className="text-sm font-medium text-foreground">Data Science Specialist</span>
               </div>
-              <div className="bg-gradient-to-r from-blue-500/20 to-indigo-500/20 px-4 py-2 rounded-full border border-blue-500/30">
-                <Code className="inline h-4 w-4 mr-2 text-blue-400" />
+              <div className="bg-gradient-to-r from-red-500/20 to-orange-600/20 dark:from-blue-500/20 dark:to-indigo-500/20 px-4 py-2 rounded-full border border-red-500/30 dark:border-blue-500/30">
+                <Code className="inline h-4 w-4 mr-2 text-red-500 dark:text-blue-400" />
                 <span className="text-sm font-medium text-foreground">Full Stack Developer</span>
               </div>
-              <div className="bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-4 py-2 rounded-full border border-green-500/30">
-                <TrendingUp className="inline h-4 w-4 mr-2 text-green-400" />
+              <div className="bg-gradient-to-r from-orange-600/20 to-yellow-500/20 dark:from-green-500/20 dark:to-emerald-500/20 px-4 py-2 rounded-full border border-orange-600/30 dark:border-green-500/30">
+                <TrendingUp className="inline h-4 w-4 mr-2 text-orange-600 dark:text-green-400" />
                 <span className="text-sm font-medium text-foreground">Problem Solver</span>
               </div>
             </div>
@@ -68,10 +68,10 @@ export default function AboutSection() {
               
               {/* Resume Preview */}
               <div className="mb-6">
-                <div className="bg-gradient-to-r from-purple-500 to-blue-500 p-1 rounded-xl">
+                <div className="bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-500 dark:to-blue-500 p-1 rounded-xl">
                   <div className="bg-card rounded-lg p-6">
                     <div className="text-center space-y-4">
-                      <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full flex items-center justify-center mx-auto">
+                      <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-500 dark:to-blue-500 rounded-full flex items-center justify-center mx-auto">
                         <GraduationCap className="text-white h-8 w-8" />
                       </div>
                       <div>
@@ -98,7 +98,7 @@ export default function AboutSection() {
               <div className="space-y-3">
                 <Button
                   onClick={handleViewResume}
-                  className="w-full bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white"
+                  className="w-full bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 dark:from-purple-500 dark:to-blue-500 dark:hover:from-purple-600 dark:hover:to-blue-600 text-white"
                   data-testid="button-view-resume"
                 >
                   <Eye className="mr-2 h-4 w-4" />
@@ -107,7 +107,7 @@ export default function AboutSection() {
                 <Button
                   onClick={handleDownloadResume}
                   variant="outline"
-                  className="w-full border-purple-500/30 hover:bg-purple-500/10"
+                  className="w-full border-orange-500/30 hover:bg-orange-500/10 dark:border-purple-500/30 dark:hover:bg-purple-500/10"
                   data-testid="button-download-resume"
                 >
                   <Download className="mr-2 h-4 w-4" />
@@ -118,7 +118,7 @@ export default function AboutSection() {
             
             {/* Floating stats */}
             <motion.div 
-              className="absolute -top-6 -right-6 bg-gradient-to-r from-purple-500 to-blue-500 p-6 rounded-2xl shadow-xl"
+              className="absolute -top-6 -right-6 bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-500 dark:to-blue-500 p-6 rounded-2xl shadow-xl"
               animate={{
                 y: [0, -10, 0],
               }}
@@ -130,12 +130,12 @@ export default function AboutSection() {
             >
               <div className="text-center">
                 <div className="text-2xl font-bold text-white" data-testid="text-graduate-year">2025</div>
-                <div className="text-sm text-purple-100">Graduate</div>
+                <div className="text-sm text-orange-100 dark:text-purple-100">Graduate</div>
               </div>
             </motion.div>
             
             <motion.div 
-              className="absolute -bottom-6 -left-6 bg-gradient-to-r from-blue-500 to-indigo-500 p-6 rounded-2xl shadow-xl"
+              className="absolute -bottom-6 -left-6 bg-gradient-to-r from-red-500 to-orange-600 dark:from-blue-500 dark:to-indigo-500 p-6 rounded-2xl shadow-xl"
               animate={{
                 y: [0, -10, 0],
               }}
@@ -148,7 +148,7 @@ export default function AboutSection() {
             >
               <div className="text-center">
                 <div className="text-2xl font-bold text-white" data-testid="text-specialization">CS</div>
-                <div className="text-sm text-blue-100">Data Science</div>
+                <div className="text-sm text-red-100 dark:text-blue-100">Data Science</div>
               </div>
             </motion.div>
           </motion.div>

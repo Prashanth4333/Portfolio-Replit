@@ -62,7 +62,7 @@ export default function ProjectsSection() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-400 dark:to-blue-400 bg-clip-text text-transparent">
               Featured Projects
             </span>
           </h2>
@@ -144,7 +144,7 @@ export default function ProjectsSection() {
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           <button
-            className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105"
+            className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 dark:from-purple-500 dark:to-blue-500 dark:hover:from-purple-600 dark:hover:to-blue-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105"
             data-testid="button-view-all-projects"
           >
             View All Projects

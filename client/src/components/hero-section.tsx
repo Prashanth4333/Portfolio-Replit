@@ -16,13 +16,13 @@ export default function HeroSection() {
 
   return (
     <section id="home" className="min-h-screen relative flex items-center justify-center overflow-hidden">
-      {/* Animated gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-orange-400 via-red-500 to-pink-500 dark:from-gray-900 dark:via-blue-900 dark:to-black animate-gradient"></div>
+      {/* Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-orange-50 to-white dark:from-gray-900 dark:via-blue-900 dark:to-black"></div>
       
       {/* Floating particles background */}
       <div className="absolute inset-0">
         <motion.div 
-          className="absolute top-20 left-10 w-72 h-72 bg-white/10 dark:bg-purple-500/10 rounded-full blur-3xl"
+          className="absolute top-20 left-10 w-72 h-72 bg-orange-100/30 dark:bg-blue-500/10 rounded-full blur-3xl"
           animate={{
             y: [0, -10, 0],
           }}
@@ -33,7 +33,7 @@ export default function HeroSection() {
           }}
         />
         <motion.div 
-          className="absolute top-40 right-10 w-96 h-96 bg-white/10 dark:bg-blue-500/10 rounded-full blur-3xl"
+          className="absolute top-40 right-10 w-96 h-96 bg-orange-200/20 dark:bg-blue-500/10 rounded-full blur-3xl"
           animate={{
             y: [0, -10, 0],
           }}
@@ -45,7 +45,7 @@ export default function HeroSection() {
           }}
         />
         <motion.div 
-          className="absolute bottom-20 left-1/3 w-80 h-80 bg-white/10 dark:bg-indigo-500/10 rounded-full blur-3xl"
+          className="absolute bottom-20 left-1/3 w-80 h-80 bg-orange-100/20 dark:bg-indigo-500/10 rounded-full blur-3xl"
           animate={{
             y: [0, -10, 0],
           }}
@@ -65,12 +65,12 @@ export default function HeroSection() {
           transition={{ duration: 0.6 }}
         >
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
-            <span className="block text-white">Hello, I'm</span>
-            <span className="block bg-gradient-to-r from-orange-400 via-red-500 to-pink-500 dark:from-blue-400 dark:via-cyan-400 dark:to-blue-300 bg-clip-text text-transparent">
+            <span className="block text-foreground dark:text-white">Hello, I'm</span>
+            <span className="block bg-gradient-to-r from-orange-500 to-red-500 dark:from-blue-400 dark:via-cyan-400 dark:to-blue-300 bg-clip-text text-transparent">
               Prashanth Chittimalla
             </span>
           </h1>
-          <p className="text-xl sm:text-2xl text-white/90 mb-8 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl sm:text-2xl text-muted-foreground dark:text-white/90 mb-8 max-w-2xl mx-auto leading-relaxed">
             Computer Science Engineering Student specializing in Data Science. Passionate about creating innovative web solutions and data-driven applications.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -85,7 +85,7 @@ export default function HeroSection() {
             <button
               onClick={() => scrollToSection("contact")}
               data-testid="button-contact"
-              className="border-2 border-white/40 hover:border-white/70 px-8 py-4 rounded-full text-white font-semibold transition-all duration-300 hover:bg-white/20 backdrop-blur-sm"
+              className="border-2 border-orange-300 hover:border-orange-400 dark:border-white/40 dark:hover:border-white/70 px-8 py-4 rounded-full text-orange-600 dark:text-white font-semibold transition-all duration-300 hover:bg-orange-50 dark:hover:bg-white/20 backdrop-blur-sm"
             >
               Get In Touch
             </button>
@@ -105,7 +105,7 @@ export default function HeroSection() {
           ease: "easeInOut",
         }}
       >
-        <ChevronDown className="text-white/70 h-8 w-8" />
+        <ChevronDown className="text-muted-foreground dark:text-white/70 h-8 w-8" />
       </motion.div>
     </section>
   );

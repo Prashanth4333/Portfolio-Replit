@@ -13,10 +13,10 @@ export default function EducationSection() {
       location: "Deshmukhi, Rangareddy",
       description: "Pursuing my passion for data science and software development with hands-on projects and industry-relevant coursework.",
       tags: ["Data Science", "Machine Learning", "Web Development"],
-      gradient: "from-purple-500 to-blue-500",
-      borderColor: "border-purple-500/50",
-      iconColor: "text-purple-400",
-      dotColor: "bg-purple-500",
+      gradient: "from-orange-500 to-red-500 dark:from-purple-500 dark:to-blue-500",
+      borderColor: "border-orange-500/50 dark:border-purple-500/50",
+      iconColor: "text-orange-500 dark:text-purple-400",
+      dotColor: "bg-orange-500 dark:bg-purple-500",
     },
     {
       id: 2,
@@ -28,10 +28,10 @@ export default function EducationSection() {
       location: "Himayatnagar, Hyderabad, Telangana",
       description: "Built strong analytical and problem-solving skills through comprehensive science and mathematics education.",
       tags: ["Mathematics", "Physics", "Chemistry"],
-      gradient: "from-blue-500 to-indigo-500",
-      borderColor: "border-blue-500/50",
-      iconColor: "text-blue-400",
-      dotColor: "bg-blue-500",
+      gradient: "from-red-500 to-orange-600 dark:from-blue-500 dark:to-indigo-500",
+      borderColor: "border-red-500/50 dark:border-blue-500/50",
+      iconColor: "text-red-500 dark:text-blue-400",
+      dotColor: "bg-red-500 dark:bg-blue-500",
     },
     {
       id: 3,
@@ -43,10 +43,10 @@ export default function EducationSection() {
       location: "Narayanaguda, Hyderabad, Telangana",
       description: "Developed fundamental academic skills and discovered my passion for technology and problem-solving.",
       tags: ["Academic Excellence", "Leadership"],
-      gradient: "from-green-500 to-emerald-500",
-      borderColor: "border-green-500/50",
-      iconColor: "text-green-400",
-      dotColor: "bg-green-500",
+      gradient: "from-orange-600 to-yellow-500 dark:from-green-500 dark:to-emerald-500",
+      borderColor: "border-orange-600/50 dark:border-green-500/50",
+      iconColor: "text-orange-600 dark:text-green-400",
+      dotColor: "bg-orange-600 dark:bg-green-500",
     },
   ];
 
@@ -61,7 +61,7 @@ export default function EducationSection() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-            <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-orange-500 to-red-500 dark:from-purple-400 dark:to-blue-400 bg-clip-text text-transparent">
               Education Journey
             </span>
           </h2>
